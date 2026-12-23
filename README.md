@@ -1,77 +1,53 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=007396&text=Nestor%20Andres%20Tabares%20David&fontSize=40&fontColor=ffffff&fontAlignY=35"/>
-</div>
+# Néstor Andrés Tabares David
 
-<h1 align="center">
-  ¡Hola! I'm Nestor Andrés Tabares David 👋
-</h1>
+**Industrial Engineering student working on applied AI, process automation and data analysis.**
 
-<p align="center">
-  <strong>Strategic Technology & Operations Architect</strong><br>
-  <em>Bridging the gap between Industrial Engineering 🛠️ and Software Systems 💻</em>
-</p>
+I study at Universidad de La Sabana in Colombia (expected graduation: March 2027) and I am an Operations Strategic Planning intern at Belcorp. I build tools for operations problems: planning production, processing spreadsheets, evaluating suppliers and answering routine inquiries.
 
-<p align="center">
-  <a href="https://portafolio-mu-five-59.vercel.app/">🌐 Portfolio</a> •
-  <a href="mailto:nestorandrestabaresdavid@gmail.com">✉️ Email</a> •
-  <a href="https://www.linkedin.com/in/nestor-andres-tabares-david-9475252a5/">💼 LinkedIn</a>
-</p>
+[Portfolio](https://portafolio-mu-five-59.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nestortada) · [Email](mailto:nestorandrestabaresdavid@gmail.com)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=nestortada&locale=en&mode=daily&theme=react&hide_border=false&border_radius=5&order=3" height="200" alt="streak graph" />
-</div>
+## Selected projects
 
----
+### [Production Planning and Simulation](https://github.com/nestortada/PaginaWebPlaneacion)
 
-## 🚀 Professional Snapshot
-- 🎓 **Double Degree Candidate:** Industrial & Informatics Engineering @ Universidad de La Sabana (8th Sem).
-- 🏅 **Mención de Honor (2025-1):** Reconocido por excelencia académica y espíritu universitario por la Facultad de Ingeniería.
-- 🏆 **Winner - Challenge Camp 2024 (Alianza Team):** Diseñó la solución ganadora al reto de Red Logística Dinámica, optimizando distribución y costos operativos.
-- ☁️ **Cloud Savvy:** Certificado en Google Cloud para modernización de infraestructura. [cite: 11]
-- 🎯 **Focus:** Transformar problemas complejos de negocio en soluciones técnicas escalables. [cite: 10]
+Web app that turns demand data into an aggregate production plan, breaks it down by product and simulates the workstations. Academic team project. I added the Excel input and modeling parameters, and updated the recommendations shown to the user.
 
-## 🛠️ Specialized Tech Stack
+`Python` `FastAPI` `PuLP` `pandas` · [Live demo](https://pagina-web-planeacion.vercel.app)
 
-### 💻 Software Development & Architecture
-<p>
-  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
-  <img alt="Node" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white">
-  <img alt="Google Cloud" src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white">
-</p>
+### [SmartFin](https://github.com/nestortada/SmartFin)
 
-### 📊 Data Intelligence & Optimization
-<p>
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white">
-  <img alt="Power Automate" src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=microsoft-power-automate&logoColor=white">
-  <img alt="Excel VBA" src="https://img.shields.io/badge/Excel_VBA-217346?style=flat-square&logo=microsoft-excel&logoColor=white">
-</p>
+Personal finance app for mobile that keeps its data on the device. In a synthetic benchmark with 100,000 transactions (Node, not production), the median time to load the first page went from 13,290 ms to 152 ms.
 
----
+`TypeScript` `React Native` `SQLite` `Jest`
 
-## 📌 High-Impact Projects & Recognition
+### [SupplierIntel](https://github.com/nestortada/supplier-intelligence-platform)
 
-### 🏆 [Dynamic Logistics Network Designer](https://github.com/nestortada/Optimizacion_analitica) 
-*Winning Solution - Challenge Camp 2024*
-- **The Problem:** Distribución de carga ineficiente y altos costos operativos.
-- **The Solution:** Modelo de optimización matemática que asegura viabilidad técnica y eficiencia en costos.
-- **Impact:** Primer puesto otorgado por Alianza Team.
+App that imports supplier catalogs, enriches product data, calculates purchasing indicators and ranks opportunities.
 
-### 🛒 Full-Stack POS Ecosystem
-- **The Solution:** Arquitectura y desarrollo de un ecosistema para gestión de inventarios y pedidos en tiempo real.
-- **Value:** Reducción de cuellos de botella operativos mediante automatización de flujos de datos.
+`Python` `FastAPI` `React` `SQLite`
 
----
+### [GlaucoAI](https://github.com/nestortada/DeepLearning)
 
-## 🤝 Let’s Connect
-I'm always open to discussing **Operations Research, Cloud Architecture, or Full-Stack Engineering**.
+Educational demo that classifies eye fundus images and shows a Grad-CAM map. It is not a diagnostic tool. Built with Ivanna Alejandra Navas Barreto, Nicolás Alonso and Sofia Isabella Endara. I prepared the patient-level data splits, and integrated ResNet18 and Grad-CAM into the API and interface.
 
-- **Email:** [nestorandrestabaresdavid@gmail.com](mailto:nestorandrestabaresdavid@gmail.com)
-- **LinkedIn:** [linkedin.com/in/nestor-andres-tabares-david](https://www.linkedin.com/in/nestor-andres-tabares-david-9475252a5/)
+`PyTorch` `FastAPI` `React` `Docker` · [Live demo](https://glaucoai-eta.vercel.app)
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=007396"/>
-</div>
+### AtenIA
+
+AI agent that answers WhatsApp inquiries from a document base, with a web admin panel. I built it for the Language Center at Universidad de La Sabana, starting from Dave Ebbelaar's public `python-whatsapp-bot` template. It was left production-ready but was not used with real users. The code is not linked here.
+
+`Python` `Flask` `Gemini` `React` `Firebase`
+
+## Tools
+
+- **Data and optimization:** Python, pandas, NumPy, SQL, PostgreSQL, PuLP, Power BI, Excel
+- **Automation:** Power Apps, Power Automate
+- **Applications:** FastAPI, Flask, React, TypeScript, Docker
+
+## Recognition
+
+- First place, Alianza Team Challenge Camp 2024 (dynamic logistics network design)
+- Second place, IN DES Challenge 2026, with team ARCOV
+- Honorable Mention, Faculty of Engineering, Universidad de La Sabana (2025-1)
+
+I am interested in junior roles in AI, automation, data or operations. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/nestortada).
